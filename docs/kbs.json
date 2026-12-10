@@ -1,29 +1,56 @@
 {
-  "generated_at": "2026-11-25T20:57:17.379907+00:00",
-  "month": "2026-Nov",
+  "generated_at": "2026-12-10T02:11:04.015563+00:00",
+  "month": "2026-Dec",
   "kbs": {
+    "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2 on Windows Server 2016": [
+      "KB5134786"
+    ],
+    "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2 on Windows Server 2019": [
+      "KB5137290"
+    ],
+    "Microsoft .NET Framework 3.5 AND 4.8 on Windows Server 2019": [
+      "KB5137289"
+    ],
+    "Microsoft .NET Framework 3.5 AND 4.8 on Windows Server 2022": [
+      "KB5137287"
+    ],
+    "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows Server 2022": [
+      "KB5137284"
+    ],
+    "Microsoft .NET Framework 3.5 AND 4.8.1 on Windows Server 2025": [
+      "KB5137282"
+    ],
+    "Microsoft .NET Framework 4.8 on Windows Server 2016": [
+      "KB5137295"
+    ],
+    "Microsoft Identity Manager on Windows Server 2022": [
+      "KB5137037"
+    ],
     "Windows Server 2016": [
       "KB5123099",
       "KB5126868",
-      "KB5131083",
-      "KB5131291"
+      "KB5131291",
+      "KB5134638",
+      "KB5134786"
     ],
     "Windows Server 2019": [
       "KB5122876",
       "KB5126651",
-      "KB5131085"
+      "KB5131085",
+      "KB5134640"
     ],
     "Windows Server 2022": [
       "KB5122882",
       "KB5126655",
-      "KB5131090"
+      "KB5131090",
+      "KB5133464"
     ],
     "Windows Server 2025": [
-      "KB5120233",
       "KB5122871",
       "KB5126646",
       "KB5131080",
-      "KB5135386"
+      "KB5134635",
+      "KB5141821"
     ]
   }
 }
